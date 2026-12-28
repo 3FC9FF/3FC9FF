@@ -10,7 +10,7 @@
 </p>
 <br>
 <p align="center">
-    <img src="https://skillicons.dev/icons?i=py,js,fastapi,rs"/>
+    <img src="https://skillicons.dev/icons?i=py,js,fastapi,rust"/>
 </p>
 
 ![Footer](./footer.png)
